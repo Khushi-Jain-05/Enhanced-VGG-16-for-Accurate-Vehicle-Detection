@@ -11,8 +11,10 @@ Key Features
 Custom Enhanced VGG-16 architecture
 
 Sample dataset:
-with_vehicles/
-without_vehicles/
+
+  with_vehicles/
+  
+  without_vehicles/
 
 Dataset splitting & balancing scripts
 
