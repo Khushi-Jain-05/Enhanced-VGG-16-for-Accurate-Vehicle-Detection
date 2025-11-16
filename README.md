@@ -26,20 +26,35 @@ Easy-to-understand modular workflow
 
 📂 Project Structure
 Enhanced-VGG-16-for-Accurate-Vehicle-Detection/
+
 │
+
 ├── balancing_dataset.ipynb
+
 ├── custom_CNN.ipynb
+
 ├── Enhanced VGG-16.ipynb
+
 ├── frames_split.ipynb
+
 ├── Grad-cam_image_generation.ipynb
+
 ├── VGG-16.ipynb
+
 │
+
 ├── dataset/
+
 │   ├── with_vehicles/
+
 │   └── without_vehicles/
+
 │
+
 ├── README.md
+
 └── requirements.txt
+
 
 🚀 How to Run
 Install dependencies
