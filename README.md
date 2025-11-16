@@ -101,8 +101,6 @@ This notebook generates:
 * 📈 Better generalization to unseen frames
 * 🎯 More interpretable predictions via Grad-CAM
 
-(You may add graphs later.)
-
 ---
 
 ## 📜 **License**
@@ -112,5 +110,3 @@ Contact the owner for usage permissions.
 
 ---
 
-Just tell me!
-```
