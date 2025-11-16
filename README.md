@@ -1,111 +1,116 @@
-Enhanced VGG-16 for Accurate Vehicle Detection
+# 🚗 **Enhanced VGG-16 for Accurate Vehicle Detection**
 
-This repository contains a complete end-to-end project for vehicle detection using an enhanced VGG-16 architecture. It includes Jupyter notebooks, dataset handling scripts, model training, evaluation, and Grad-CAM visualizations.
+This repository contains a complete end-to-end project for **vehicle detection** using an **enhanced VGG-16 deep learning model**.  
+It includes Jupyter notebooks, dataset preparation scripts, training pipelines, evaluation, and **Grad-CAM visualizations** for explainability.
 
+---
 
-📌 Project Overview
+## 📌 **Project Overview**
 
-This project focuses on improving vehicle detection accuracy by modifying the traditional VGG-16 architecture and training it on custom vehicle/non-vehicle frames extracted from video data.
+This project improves the classical **VGG-16 architecture** to achieve better accuracy on a custom dataset of vehicle and non-vehicle images.
 
+The dataset is created from extracted video frames and contains:
 
-Key Features
+- `with_vehicles/`  
+- `without_vehicles/`  
 
-Custom Enhanced VGG-16 architecture
+The project also provides:
 
-Sample dataset:
+- Dataset splitting & balancing  
+- Custom CNN baseline  
+- Grad-CAM heatmaps  
+- Easy-to-run notebook workflow  
 
-  with_vehicles/
-  
-  without_vehicles/
+---
 
-Dataset splitting & balancing scripts
+## ⭐ **Key Features**
 
-Custom CNN baseline model
+- ✔ Custom **Enhanced VGG-16** architecture  
+- ✔ Small **sample dataset** included  
+- ✔ Notebook-based modular workflow  
+- ✔ Dataset balancing and splitting  
+- ✔ Grad-CAM heatmaps for explainability  
+- ✔ Custom CNN model for comparison  
+- ✔ End-to-end training and evaluation  
 
-Grad-CAM heatmaps for explainability
+---
 
-Notebook-based experimentation
+## 📂 **Project Structure**
 
-Easy-to-understand modular workflow
+```
 
-
-📂 Project Structure
 Enhanced-VGG-16-for-Accurate-Vehicle-Detection/
-
 │
-
 ├── balancing_dataset.ipynb
-
 ├── custom_CNN.ipynb
-
 ├── Enhanced VGG-16.ipynb
-
 ├── frames_split.ipynb
-
 ├── Grad-cam_image_generation.ipynb
-
 ├── VGG-16.ipynb
-
 │
-
 ├── dataset/
-
 │   ├── with_vehicles/
-
 │   └── without_vehicles/
-
 │
-
 ├── README.md
-
 └── requirements.txt
 
+````
 
-🚀 How to Run
-Install dependencies
+---
+
+## 🚀 **How to Run the Project**
+
+### **1️⃣ Install dependencies**
+```bash
 pip install -r requirements.txt
+````
 
-Open Jupyter Notebook
+### **2️⃣ Launch Jupyter Notebook**
+
+```bash
 jupyter notebook
+```
 
+### **3️⃣ Run the notebooks in this order**
 
-Run notebooks in this order:
+1. `frames_split.ipynb`
+2. `balancing_dataset.ipynb`
+3. `VGG-16.ipynb`
+4. `Enhanced VGG-16.ipynb`
+5. `custom_CNN.ipynb`
+6. `Grad-cam_image_generation.ipynb`
 
-frames_split.ipynb
+---
 
-balancing_dataset.ipynb
+## 🔍 **Model Explainability — Grad-CAM**
 
-VGG-16.ipynb
+Grad-CAM visualizations help identify **where the model is looking** when detecting vehicles.
 
-Enhanced VGG-16.ipynb
+This notebook generates:
 
-custom_CNN.ipynb
+* 🔥 Heatmaps
+* 🖼 Overlayed images
+* 📊 Side-by-side comparisons
 
-Grad-cam_image_generation.ipynb
+---
 
+## 📊 **Results (Summary)**
 
-🔍 Model Explainability — Grad-CAM
+* 🚀 Higher accuracy than standard VGG-16
+* 📈 Better generalization to unseen frames
+* 🎯 More interpretable predictions via Grad-CAM
 
-Grad-CAM visualizations highlight important vehicle regions detected by the network.
-The notebook generates:
+(You may add graphs later.)
 
-Heatmaps
+---
 
-Overlayed images
+## 📜 **License**
 
-Side-by-side comparisons
+This project is **private**.
+Contact the owner for usage permissions.
 
+---
 
-📊 Results
-
-Improved accuracy over standard VGG-16
-
-Better generalization on unseen frames
-
-Clear interpretability using Grad-CAM
-
-(You can insert accuracy graphs later.)
-
-📜 License
-
-This project is private. Contact the owner for usage permission.
+Just tell me!
+```
