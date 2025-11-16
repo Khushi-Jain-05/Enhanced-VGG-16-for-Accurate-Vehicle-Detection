@@ -49,12 +49,15 @@ Enhanced-VGG-16-for-Accurate-Vehicle-Detection/
 ├── VGG-16.ipynb
 │
 ├── dataset/
+│   ├── README.md
 │   ├── with_vehicles/
 │   └── without_vehicles/
 │
 ├── README.md
-└── requirements.txt
-
+├── requirements.txt            
+├── LICENSE                     
+├── project_info.json              
+└── .gitignore  
 ````
 
 ---
