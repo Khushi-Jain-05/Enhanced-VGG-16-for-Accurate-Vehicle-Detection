@@ -2,9 +2,11 @@ Enhanced VGG-16 for Accurate Vehicle Detection
 
 This repository contains a complete end-to-end project for vehicle detection using an enhanced VGG-16 architecture. It includes Jupyter notebooks, dataset handling scripts, model training, evaluation, and Grad-CAM visualizations.
 
+
 📌 Project Overview
 
 This project focuses on improving vehicle detection accuracy by modifying the traditional VGG-16 architecture and training it on custom vehicle/non-vehicle frames extracted from video data.
+
 
 Key Features
 
@@ -25,6 +27,7 @@ Grad-CAM heatmaps for explainability
 Notebook-based experimentation
 
 Easy-to-understand modular workflow
+
 
 📂 Project Structure
 Enhanced-VGG-16-for-Accurate-Vehicle-Detection/
@@ -80,6 +83,7 @@ custom_CNN.ipynb
 
 Grad-cam_image_generation.ipynb
 
+
 🔍 Model Explainability — Grad-CAM
 
 Grad-CAM visualizations highlight important vehicle regions detected by the network.
@@ -90,6 +94,7 @@ Heatmaps
 Overlayed images
 
 Side-by-side comparisons
+
 
 📊 Results
 
