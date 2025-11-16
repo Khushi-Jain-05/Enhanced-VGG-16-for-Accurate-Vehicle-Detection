@@ -1,0 +1,41 @@
+{
+  "project_name": "Enhanced VGG-16 for Accurate Vehicle Detection",
+  "contributors": [
+    "Khushi Jain",
+    "Harshitha B",
+    "Kailas Krsna S", 
+    "Gaurav Amin", 
+    "Ashwini Kodipalli", 
+    "Baishali Garai"
+  ],
+  "version": "1.0.0",
+  "description": "Deep learning project using an enhanced VGG-16 architecture for vehicle vs non-vehicle classification, including dataset preparation, model experimentation, and Grad-CAM explainability.",
+
+  "notebooks": [
+    "frames_split.ipynb",
+    "balancing_dataset.ipynb",
+    "VGG-16.ipynb",
+    "Enhanced VGG-16.ipynb",
+    "custom_CNN.ipynb",
+    "Grad-cam_image_generation.ipynb"
+  ],
+
+  "dataset": {
+    "with_vehicles": "dataset/with_vehicles/",
+    "without_vehicles": "dataset/without_vehicles/"
+  },
+
+  "dependencies_file": "requirements.txt",
+  "license": "Private - All Rights Reserved",
+
+  "tags": [
+    "VGG-16",
+    "CNN",
+    "Deep Learning",
+    "Vehicle Detection",
+    "Computer Vision",
+    "Grad-CAM",
+    "Image Classification",
+    "Jupyter Notebooks"
+  ]
+}
